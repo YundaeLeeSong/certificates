@@ -8,6 +8,7 @@ Each certification is organized in a dedicated directory using the `{YYYYMMDD}-{
 
 ## Certificate Catalog
 
-| Exam Date | Exam Code | Certification Title | Issuer | Blueprint Version | Status | Context Directory |
-| :-- | :-- | :-- | :-- | :-- | :-- | :-- |
-| `2026-12-26` | `CCDV-F` | Claude Certified Developer - Foundations | Anthropic | Version 1.1 (Effective 2026-12-07) | `Scheduled` | [20261226-anthropic_ccdv_f/](20261226-anthropic_ccdv_f/README.md) |
+| Exam Date    | Exam Code | Certification Title                      | Issuer    | Blueprint Version                  | Status      | Context Directory                                                 |
+| :----------- | :-------- | :--------------------------------------- | :-------- | :--------------------------------- | :---------- | :---------------------------------------------------------------- |
+| `2026-12-26` | `CCDV-F`  | Claude Certified Developer - Foundations | Anthropic | Version 1.1 (Effective 2026-12-07) | `Scheduled` | [20261226-anthropic_ccdv_f/](20261226-anthropic_ccdv_f/README.md) |
+
